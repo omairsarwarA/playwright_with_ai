@@ -25,7 +25,7 @@ test('alert', async ({ page }) => {
     await clickForJsAlertButton.click();
 });
 
-test.only('alert-2', async ({ page }) => {
+test('alert-2', async ({ page }) => {
 
     await page.goto('https://the-internet.herokuapp.com/javascript_alerts');
 

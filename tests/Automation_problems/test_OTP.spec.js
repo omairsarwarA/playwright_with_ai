@@ -1,5 +1,4 @@
 import { test, expect } from '@playwright/test';
-import fetch from 'node-fetch'; // only needed if Node <18; Node 18+ has native fetch
 
 async function createTempEmail() {
     // Step 1: Get domain list
